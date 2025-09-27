@@ -1,0 +1,51 @@
+
+.main{
+    border: 2px solid black;
+    width: 220px;
+    margin: auto;
+     background-color: black; 
+}
+.final-result{
+    margin: 20px;
+    margin-left: 15px;
+      background-color: grey;  
+     border: 1px white; 
+   padding: 10px;
+}
+.border-line{
+    border-bottom: 3px solid gray;
+}
+.AC-button{
+    position: relative;
+    left: 6px;
+    width: 35px;
+    margin: 6px;
+    padding: 8px;
+    background-color: rgb(231, 71, 71);
+    border-radius: 4px;
+    border: 1px white;
+    color: white;
+    
+}
+.operator{
+    position: relative;
+    left: 6px;
+    width: 35px;
+    margin: 6px;
+    padding: 8px;
+    background-color: rgb(60, 224, 170);
+    border-radius: 4px;
+    border: 1px white;
+    color: white;
+}
+.number{
+     position: relative;
+    left: 6px;
+    width: 35px;
+    margin: 6px;
+    padding: 8px;
+    background-color: grey;
+    border-radius: 4px;
+    border: 1px white;
+    color: white;
+}
